@@ -128,4 +128,8 @@ Os testes verificam os quatro gêneros, a correspondência entre história, deri
 
 ## Uso de inteligência artificial
 
-O código inicial e a documentação foram desenvolvidos com auxílio do ChatGPT. A geração das histórias não utiliza LLMs: é realizada por meio de regras de produção e escolhas aleatórias. 
+O código inicial e a documentação foram desenvolvidos com auxílio do ChatGPT. A geração das histórias não utiliza LLMs: é realizada por meio de regras de produção e escolhas aleatórias. O uso de IA no desenvolvimento deve ser explicado no vídeo de apresentação, conforme o enunciado da disciplina.
+
+## Versão 2
+
+O seletor de tamanho permite histórias curtas, médias e longas, com título e parágrafos. Cada gênero tem um enredo temático coerente; produções alternativas variam a narração. A API `/gerar` aceita o campo opcional `tamanho` (`curta`, `media`, `longa`). O motor de derivação continua o mesmo.

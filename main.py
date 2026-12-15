@@ -19,7 +19,10 @@ def gerar_historia():
         if not isinstance(valor, str) or len(valor)>100 or '<' in valor or '>' in valor:
             return jsonify(erro='Use até 100 caracteres, sem sinais < ou >.'), 400
         campos.append(valor.strip())
-    return jsonify(gerar(criar_gramatica(dados['genero'], *campos)))
+    tamanho = dados.get('tamanho', 'media')
+    if tamanho not in ('curta', 'media', 'longa'):
+        return jsonify(erro='Tamanho inválido.'), 400
+    return jsonify(gerar(criar_gramatica(dados['genero'], *campos, tamanho=tamanho)))
 
 if __name__ == '__main__':
     app.run()
