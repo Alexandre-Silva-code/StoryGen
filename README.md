@@ -128,7 +128,7 @@ Os testes verificam os quatro gêneros, a correspondência entre história, deri
 
 ## Uso de inteligência artificial
 
-O código inicial e a documentação foram desenvolvidos com auxílio do ChatGPT. A geração das histórias não utiliza LLMs: é realizada por meio de regras de produção e escolhas aleatórias. O uso de IA no desenvolvimento deve ser explicado no vídeo de apresentação, conforme o enunciado da disciplina.
+O código inicial e a documentação foram desenvolvidos com auxílio do ChatGPT. A geração das histórias não utiliza LLMs: é realizada por meio de regras de produção e escolhas aleatórias.
 
 ## Versão 2
 
